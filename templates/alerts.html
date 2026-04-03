@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Alerts | CloudOps AI{% endblock %}
+
+{% block content %}
+<section class="section">
+    <h1 class="page-title">Active Alerts</h1>
+
+    <div class="alert-list">
+        <div class="glass-card alert-item critical">
+            <h3>Critical CPU Spike</h3>
+            <p>Node-12 reached 96% CPU utilization. Auto-scaling triggered.</p>
+        </div>
+
+        <div class="glass-card alert-item warning">
+            <h3>High Memory Usage</h3>
+            <p>Application cluster memory usage crossed 80% threshold.</p>
+        </div>
+
+        <div class="glass-card alert-item success">
+            <h3>Recovery Successful</h3>
+            <p>Web service restarted automatically and is now stable.</p>
+        </div>
+
+        <div class="glass-card alert-item info">
+            <h3>Security Scan Completed</h3>
+            <p>Latest compliance and IAM verification completed without issues.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

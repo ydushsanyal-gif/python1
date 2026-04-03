@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Settings | CloudOps AI{% endblock %}
+
+{% block content %}
+<section class="section">
+    <h1 class="page-title">Platform Settings</h1>
+
+    <div class="card-grid">
+        <div class="glass-card">
+            <h3>Theme</h3>
+            <p>Futuristic dark mode enabled</p>
+        </div>
+
+        <div class="glass-card">
+            <h3>Notifications</h3>
+            <p>Email alerts, SMS escalation, and webhook integration active</p>
+        </div>
+
+        <div class="glass-card">
+            <h3>Security</h3>
+            <p>MFA enabled and session protection configured</p>
+        </div>
+
+        <div class="glass-card">
+            <h3>Automation</h3>
+            <p>Auto-healing and restart policies active for critical services</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

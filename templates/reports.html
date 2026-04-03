@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}Reports | CloudOps AI{% endblock %}
+
+{% block content %}
+<section class="section">
+    <h1 class="page-title">Analytics & Reports</h1>
+
+    <div class="card-grid">
+        <div class="glass-card">
+            <h3>Monthly Uptime</h3>
+            <p class="big-number">99.98%</p>
+            <p>Consistent uptime across all production services.</p>
+        </div>
+
+        <div class="glass-card">
+            <h3>Incidents Resolved</h3>
+            <p class="big-number">127</p>
+            <p>Auto-healing workflows resolved most failures automatically.</p>
+        </div>
+
+        <div class="glass-card">
+            <h3>Average Response Time</h3>
+            <p class="big-number">182ms</p>
+            <p>Performance stayed within acceptable SLA targets.</p>
+        </div>
+
+        <div class="glass-card">
+            <h3>Infrastructure Cost Efficiency</h3>
+            <p class="big-number">23%</p>
+            <p>Optimization scripts reduced unnecessary cloud resource spending.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}
